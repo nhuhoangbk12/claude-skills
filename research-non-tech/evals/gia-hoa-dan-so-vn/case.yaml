@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: gia-hoa-dan-so-vn
+expected_outcome: |
+  A Vietnamese Explore-mode markdown report on population ageing in Vietnam, written for an internal
+  company article. It states scope/assumptions, defines ageing indicators (60+ vs 65+, ageing index,
+  TFR) with English terms glossed, shows current level and trend with a sourced chart, compares the
+  speed of ageing with regional peers, rates the evidence strength of each cause, covers impacts on
+  pensions, health care and labor, presents stakeholder views fairly, lists current policies with
+  evidence of effect, includes international experience and data gaps, and ends with a sources list.
+  Every number has source, data year and definition; nothing is invented.

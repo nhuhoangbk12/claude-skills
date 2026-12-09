@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: ap-luc-hoc-them
+expected_outcome: |
+  A Vietnamese Explore-mode report on the pressure of private tutoring (dạy thêm học thêm / shadow
+  education) on Vietnamese students, scoped to a parent of a grade-9 student in Hanoi. It covers
+  scale with sourced data (e.g. VHLSS household spending, survey participation rates), causes with
+  evidence strength (exam competition for public grade-10 places, curriculum, teacher pay, social
+  norms), whether tutoring raises scores with correlation vs causation discussed, mental-health
+  impacts handled informationally with a support note, the views of students, parents, teachers,
+  schools and the ministry steelmanned, the 2024-2025 regulation on extra teaching (Thông tư 29/2024)
+  and its observed effects, international experience (e.g. Korea, China's 2021 double reduction),
+  data gaps and sources. It does not give a personal verdict and avoids naming private individuals.

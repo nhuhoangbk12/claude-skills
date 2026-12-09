@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: nhat-han-ty-le-sinh
+expected_outcome: |
+  A Vietnamese Compare-mode report on how Japan and South Korea have responded to low fertility.
+  It has TL;DR, explicit comparison criteria, a comparison table where every figure carries a year
+  and source (TFR, spending, policy instruments, timeline), a chart, a context analysis per country
+  (labor market, housing, gender norms, work culture), lessons and transferability for Vietnam with
+  Vietnam's own current TFR from an official source, a section on the limits of the comparison, and
+  a sources list. Causal claims about policy effects are rated for evidence strength.
