@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: docker-for-beginners
+expected_outcome: |
+  A Vietnamese Explore-mode markdown report on Docker for a beginner with a Node.js + PostgreSQL app
+  developed on Windows 11 and deployed to an Ubuntu VPS. It has TL;DR, what it is, how it works with a
+  diagram, pros/cons, when to use / not use, maturity with sourced and dated facts, Windows-specific
+  getting-started steps, and a sources list. Claims carry sources, dates and evidence labels.
