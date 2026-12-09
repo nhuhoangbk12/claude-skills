@@ -25,16 +25,15 @@ Ask **at most one round** of questions — a second round wastes the user's time
 - **Goal** — learn it, pick for a new project, migrate, convince a team?
 - **Context** — current stack, scale (users, data, traffic), budget, team skill level, deployment target (cloud / VPS / on-prem), OS if setup steps matter.
 - **Must-haves / deal-breakers** — license, self-host, language, compliance, latency...
-- **Output format** — only if the user didn't specify one. Propose 2–4 fitting formats, with a recommended default, e.g.:
-  - Markdown reply in chat (fast, read once)
-  - Markdown file `.md` (keep / share)
-  - Artifact: Docs page or HTML report with diagrams (shareable link)
-  - Slide deck (Slides artifact or `.pptx`) to present to a team
-  - Spreadsheet comparison (Sheets / `.xlsx`) when there are many options × criteria
+- **Output format** — if the user didn't specify one, always ask (never silently pick). Propose these options, with the artifact marked as recommended and listed first:
+  1. **Artifact (khuyến nghị)** — a published report page (Docs artifact, or an HTML page with rendered diagrams) with a shareable link; best for keeping, sharing and reading diagrams
+  2. **Markdown** — a reply in chat (fast, read once) or a `.md` file
+  3. **Slide deck** — Slides artifact or `.pptx`, to present to a team
+  4. Other formats when they fit, e.g. a spreadsheet (Sheets / `.xlsx`) when there are many options × criteria
 
 Rules of thumb:
-- If the request is already clear enough to start, don't block on context: write an **"Giả định"** line at the top of the report (e.g. "Giả định: team 3 người, mới làm quen container, deploy lên VPS Linux") and proceed. Only the output format is worth asking about when unspecified, and you can ask it together with any other question in the same round.
-- If nobody can answer (scheduled/unattended run, or the user already ignored the question), default to a Markdown reply in chat, state the assumptions and the format choice at the top, and continue.
+- If the request is already clear enough to start, don't block on context: write an **"Giả định"** line at the top of the report (e.g. "Giả định: team 3 người, mới làm quen container, deploy lên VPS Linux") and proceed. The output format is the exception: when unspecified, ask it — together with any other question, in the same single round.
+- If nobody can answer (scheduled/unattended run, or the user already ignored the question), default to the recommended artifact (or a Markdown reply in chat if no artifact tool is available), state the assumptions and the format choice at the top, and continue.
 - **The current request outranks memory.** Saved notes about the user's projects can fill gaps (e.g. OS, usual stack), but if they conflict with what the user just said (e.g. memory says "2 VPS", the message says "1 VPS"), follow the message and don't build recommendations on the stale note — the user described their situation as it is now.
 
 ## 3. Plan the research
