@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: retail-chain-pos
+expected_outcome: |
+  A Vietnamese HLD with standardized store template, zero-touch/cloud-managed operations for a 3-person IT team, payment/card data isolated for PCI DSS scope, primary + backup (4G/5G or second ISP) WAN per store, central management and monitoring, rollout plan with pilot, IP plan scaling to 30+ stores.

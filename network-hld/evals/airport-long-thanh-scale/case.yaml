@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: airport-long-thanh-scale
+expected_outcome: |
+  A Vietnamese HLD for a new international airport at the scale of Long Thanh / Gia Binh phase 1 (about 25-30 million passengers per year, cited or stated as an assumption): fiber backbone with two separate core rooms and diverse paths, building/zone types as tiers, multi-tenant isolation for airlines, handlers, concessionaires and government agencies, OT/IT separation for airport operational systems, passenger Wi-Fi sized by peak occupancy, airport systems (AODB, FIDS, CUPPS, BHS) accounted for, ATC as demarcation only, plus the standard HLD elements.

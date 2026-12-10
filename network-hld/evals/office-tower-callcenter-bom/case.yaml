@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: office-tower-callcenter-bom
+expected_outcome: |
+  A Vietnamese HLD for an 8-floor single-site office: collapsed-core or 3-tier decision, Wi-Fi capacity design with guest isolation, camera/access-control segmentation, PoE budget, QoS for VoIP, HA for call center, and an equipment/BOM section with sourced, dated prices and recurring license costs.

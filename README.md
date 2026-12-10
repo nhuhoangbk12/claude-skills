@@ -48,3 +48,22 @@ Researches a non-technical, real-world issue (society, economy, demography, educ
 - Uses subagents only on a cheaper model than the main agent (max 5); runs a quality checklist before answering.
 
 **Files:** `SKILL.md`, `references/report-templates.md`, `references/sources.md`, `evals/` (3 test cases: extra-tutoring pressure, population ageing in Vietnam, Japan vs Korea low fertility).
+
+### [network-hld](network-hld/)
+
+Produces a high-level design (HLD) for an enterprise network — HQ / campus LAN, branches, WAN / SD-WAN, Internet edge, Wi-Fi, security zones, IP plan, routing, redundancy — as a Vietnamese design document (technical terms kept in English) with topology diagrams. Also covers large, critical or multi-tenant campuses (airports, hospitals, factories, universities, malls) and reviews of existing designs. For plain product comparisons, use `research-tech`.
+
+**Triggers:** "thiết kế mạng cho công ty", "thiết kế hệ thống mạng", "HLD mạng", "quy hoạch mạng", "kết nối các chi nhánh", "triển khai SD-WAN", "thiết kế mạng sân bay"...
+
+**How it works**
+- Asks at most one round of clarifying questions (sites & users, output format, vendor & cost, the biggest architectural unknown). If the request is already clear, states assumptions and proceeds.
+- If no output format is given, asks and proposes: artifact (recommended), markdown, Word, slides.
+- Vendor-neutral by default (device roles + capability requirements); optional vendor option sets and BOM with every price sourced and dated, recurring licenses and 3–5-year TCO.
+- Keeps the HLD / LLD boundary: architecture decisions, no configs or port maps.
+- Works in order: requirements → site tiers (or building/zone types for one large campus) → key decisions with alternatives → design areas → sizing with arithmetic shown → IP plan recomputed → rollout → risks and LLD to-do list.
+- Required content: assumptions, overall + per-tier + segmentation diagrams (Mermaid, quoted labels), zone-to-zone policy matrix, summarizable IP plan, failure-scenario table (incl. loss of the hub site), design decision log.
+- Large campuses: fiber backbone with two core rooms in separate buildings, VRF per tenant group, OT/IT separation (IEC 62443), public Wi-Fi sized by peak occupancy, systems owned by others (e.g. ATC) shown as demarcation only. Looks up public figures when the user names a real facility for scale.
+- Vietnam notes: carrier diversity, international links for SaaS, power/UPS, regulations to verify before citing.
+- Neutral voice inside the document; runs a quality checklist before delivering.
+
+**Files:** `SKILL.md`, `references/design-guidelines.md`, `references/hld-template.md`, `evals/` (4 test cases: HQ + 4 branches with SD-WAN, 8-floor office with call center and BOM, 30-store retail chain with POS, airport at Long Thành / Gia Bình scale).
