@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: multi-branch-sdwan
+expected_outcome: |
+  A Vietnamese HLD document for 1 HQ + 4 branches: site tiers, overall and per-tier topology diagrams, SD-WAN decision with alternatives, dual ISPs of different carriers, MISA reachable from branches, cameras/IoT segmented, IP plan with per-site summary blocks, failure scenarios, risks and open questions.
