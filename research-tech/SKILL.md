@@ -56,7 +56,11 @@ Before searching, write down (for yourself) the questions the report must answer
 - Scale effort to the question: a narrow Explore ≈ 5–10 searches/fetches; a 3–5 option Compare ≈ 15–30.
 
 ### Subagents (optional, for breadth)
-Use subagents only when they run on a **cheaper model than you** (e.g. you are Opus → subagents on Sonnet or Haiku with medium effort). If no cheaper model is available, or you are already the cheapest, do the research yourself.
+Use subagents only in one of these two cases:
+- they run on a **cheaper model than you** (e.g. you are Opus → subagents on Sonnet or Haiku with medium effort), or
+- you are running at **xhigh or max effort** and the subagents run on the **same model at low or medium effort**.
+
+Otherwise (no cheaper model available and you are not at xhigh/max effort), do the research yourself.
 - At most **5** subagents. Typical split: one per option in Compare mode; in Explore mode, one per facet (e.g. architecture, ecosystem/maturity, pitfalls) only if the topic is broad.
 - Give each subagent: the option/facet, the user's context, the criteria list, the source-priority rules above, the counter-evidence queries, and require every claim to come back with URL + publication/last-updated date + label (see §5). Ask for raw findings, not prose.
 - **You remain responsible**: spot-check the most decision-relevant numbers and claims yourself (pricing, license, performance figures, last release date), resolve conflicts between subagents, and do the synthesis and recommendation yourself.
@@ -115,5 +119,11 @@ Go through this list and fix anything that fails — it is cheaper than the user
 
 ## 9. Deliver
 
-- Deliver in the chosen format. For files, give them clear names (`research-docker-cho-nguoi-moi.md`, `so-sanh-prisma-vs-drizzle.pptx`).
-- End with one short line offering the natural next step (e.g. a proof-of-concept plan, a deeper dive into one option), not a recap of what you did.
+Write the report as Markdown first (it is the master copy), then produce the chosen format from it:
+
+- **Artifact** — use the session's artifact tool. If it offers a document type (e.g. Docs), create from that type and follow its instructions; otherwise publish one self-contained HTML page that renders the Mermaid blocks as diagrams (load mermaid from `cdn.jsdelivr.net`) and keeps tables, labels and the sources list. Reply with a one-line summary; the artifact card carries the link.
+- **Markdown** — save a `.md` file and send it to the user (or put it in the reply for a short report).
+- **Slide deck** — load the pptx skill (or the Slides artifact type if the user asked for "slide" without naming a file format and it exists). One idea per slide: TL;DR + recommendation, criteria, comparison table, one slide per option, "chọn A nếu…", sources. Rebuild charts from the sourced numbers, keep the source line under each chart, and put details in speaker notes.
+- **Spreadsheet** — one row per option, one column per criterion, plus weights and a weighted-score column computed with formulas; keep sources in a separate sheet.
+
+No format can drop the evidence apparatus: sources, dates, labels, the confidence level and the "Giả định" line travel with the report in every format. Name files clearly (`research-docker-cho-nguoi-moi.md`, `so-sanh-prisma-vs-drizzle.pptx`). End with one short line offering the natural next step (e.g. a proof-of-concept plan, a deeper dive into one option), not a recap of what you did.

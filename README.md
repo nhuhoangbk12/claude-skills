@@ -1,5 +1,24 @@
 # Claude Skills
-My skill to support working 
+
+Personal Claude skills for research and network design work. Each skill lives in its own folder and writes its output in Vietnamese, keeping technical terms in English.
+
+| Skill | Use it for |
+|---|---|
+| [research-tech](research-tech/) | Understanding or choosing a technology |
+| [research-non-tech](research-non-tech/) | Understanding a social, economic or policy issue |
+| [network-hld](network-hld/) | High-level design (or review) of an enterprise network |
+
+## Install
+
+- **Claude (web, desktop, mobile):** zip one skill folder (the zip must contain the folder with its `SKILL.md`, e.g. `research-tech/SKILL.md`) and upload it in the Skills section of Claude's settings.
+- **Claude Code:** copy the skill folder into your personal skills folder (`%USERPROFILE%\.claude\skills\` on Windows, `~/.claude/skills/` on macOS/Linux) or into a project's `.claude/skills/` folder.
+
+## Evals
+
+Each skill has an `evals/` folder:
+
+- **Output-quality cases:** one folder per case with `prompt.md` (the user request), `case.yaml` (expected outcome) and `graders/` (one check per file). Run them with the skill-creator skill, e.g. ask Claude: "dùng skill-creator chạy evals của research-tech".
+- **Triggering:** `trigger-queries.json` lists realistic requests that should and should not activate the skill, including near-misses that belong to a sibling skill. Use it with skill-creator's description optimization whenever a `description` changes. Keep each description under the 1024-character limit; the research-non-tech and network-hld descriptions are already close to it.
 
 ## Skills
 
@@ -20,10 +39,10 @@ Researches a technology or technical topic, or compares technical options (libra
 - Searches each option separately and actively looks for counter-evidence ("X problems", "why we left X"), including for the recommended option.
 - Every number has a source and date; info older than 12 months is flagged; claims are labeled fact / vendor claim / community opinion; no invented data.
 - Draws diagrams wherever possible (flows, architecture, decision trees, charts).
-- Uses subagents only on a cheaper model than the main agent (max 5); the main agent verifies and synthesizes.
+- Uses subagents (max 5) only on a cheaper model than the main agent, or on the same model at low/medium effort when the main agent runs at xhigh/max effort; the main agent verifies and synthesizes.
 - Runs a quality checklist before answering.
 
-**Files:** `SKILL.md`, `references/report-templates.md`, `evals/` (2 test cases: Docker for beginners, local vs public AI).
+**Files:** `SKILL.md`, `references/report-templates.md`, `evals/` (2 test cases: Docker for beginners, local vs public AI; `trigger-queries.json`).
 
 ### [research-non-tech](research-non-tech/)
 
@@ -45,9 +64,9 @@ Researches a non-technical, real-world issue (society, economy, demography, educ
 - Steelmans every stakeholder, separates evidence from value judgments, gives no personal verdict on contested political or moral questions, and checks for survivorship bias, anecdotes and Western framing.
 - Handles sensitive topics informationally, never names private individuals, and adds verified support contacts.
 - Draws causal maps, trend charts, policy timelines and comparison charts from sourced numbers.
-- Uses subagents only on a cheaper model than the main agent (max 5); runs a quality checklist before answering.
+- Uses subagents (max 5) only on a cheaper model than the main agent, or on the same model at low/medium effort when the main agent runs at xhigh/max effort; runs a quality checklist before answering.
 
-**Files:** `SKILL.md`, `references/report-templates.md`, `references/sources.md`, `evals/` (3 test cases: extra-tutoring pressure, population ageing in Vietnam, Japan vs Korea low fertility).
+**Files:** `SKILL.md`, `references/report-templates.md`, `references/sources.md`, `evals/` (3 test cases: extra-tutoring pressure, population ageing in Vietnam, Japan vs Korea low fertility; `trigger-queries.json`).
 
 ### [network-hld](network-hld/)
 
@@ -66,4 +85,4 @@ Produces a high-level design (HLD) for an enterprise network — HQ / campus LAN
 - Vietnam notes: carrier diversity, international links for SaaS, power/UPS, regulations to verify before citing.
 - Neutral voice inside the document; runs a quality checklist before delivering.
 
-**Files:** `SKILL.md`, `references/design-guidelines.md`, `references/hld-template.md`, `evals/` (4 test cases: HQ + 4 branches with SD-WAN, 8-floor office with call center and BOM, 30-store retail chain with POS, airport at Long Thành / Gia Bình scale).
+**Files:** `SKILL.md`, `references/design-guidelines.md`, `references/hld-template.md`, `evals/` (4 test cases: HQ + 4 branches with SD-WAN, 8-floor office with call center and BOM, 30-store retail chain with POS, airport at Long Thành / Gia Bình scale; `trigger-queries.json`).

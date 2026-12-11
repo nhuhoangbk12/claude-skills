@@ -1,0 +1,13 @@
+[
+  {"query": "Postgres hay MySQL cho dự án mới?", "should_trigger": true},
+  {"query": "So sánh Prisma vs Drizzle cho app Next.js của mình", "should_trigger": true},
+  {"query": "Có nên dùng Kubernetes cho 3 con VPS không?", "should_trigger": true},
+  {"query": "Tìm hiểu giúp mình về WebAssembly, dùng vào việc gì", "should_trigger": true},
+  {"query": "Redis với Memcached khác nhau thế nào, nên chọn cái nào để cache session?", "should_trigger": true},
+  {"query": "Fortinet hay Palo Alto cho firewall công ty 200 người?", "should_trigger": true},
+  {"query": "Docker compose báo lỗi port 5432 already in use, sửa sao?", "should_trigger": false},
+  {"query": "Viết giúp hàm Prisma lấy user theo email", "should_trigger": false},
+  {"query": "Recursion là gì?", "should_trigger": false},
+  {"query": "Thiết kế mạng cho công ty 3 chi nhánh, 150 người", "should_trigger": false},
+  {"query": "Vì sao tỷ lệ sinh ở Hàn Quốc thấp vậy?", "should_trigger": false}
+]

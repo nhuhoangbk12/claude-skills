@@ -61,7 +61,11 @@ Write down for yourself: the sub-questions the report must answer, the key indic
 - Scale effort: Nhanh ≈ 6–10 searches/fetches; Tiêu chuẩn ≈ 12–25; Chuyên sâu or a 3+ case Compare ≈ 25–40.
 
 ### Subagents (optional, for breadth)
-Use subagents only when they run on a **cheaper model than you** (e.g. you are Opus → subagents on Sonnet or Haiku, medium effort). If no cheaper model is available, research yourself.
+Use subagents only in one of these two cases:
+- they run on a **cheaper model than you** (e.g. you are Opus → subagents on Sonnet or Haiku, medium effort), or
+- you are running at **xhigh or max effort** and the subagents run on the **same model at low or medium effort**.
+
+Otherwise (no cheaper model available and you are not at xhigh/max effort), research yourself.
 - At most **5** subagents. Typical split: one per country/policy in Compare mode; one per facet (data & trends, causes, solutions & evaluations, stakeholder views, international) in Explore mode when the topic is broad.
 - Brief each one with: its slice, the user's scope (geography, time, group), the source priority, Vietnamese + English query ideas, the counter-evidence instruction, and require each claim to come back with URL, publisher, data year, definition/method and evidence label (§5). Ask for raw findings, not prose.
 - **You stay responsible**: verify the headline numbers yourself on the original source, reconcile conflicts, judge evidence strength, and write the synthesis yourself.
