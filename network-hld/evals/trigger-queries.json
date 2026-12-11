@@ -1,0 +1,12 @@
+[
+  {"query": "Thiết kế hệ thống mạng cho công ty 200 người, trụ sở Hà Nội và 4 chi nhánh", "should_trigger": true},
+  {"query": "Lập HLD mạng cho toà văn phòng 8 tầng có call center", "should_trigger": true},
+  {"query": "Kết nối 30 cửa hàng về trụ sở, có nên triển khai SD-WAN không, thiết kế giúp mình", "should_trigger": true},
+  {"query": "Review giúp bản thiết kế mạng LAN/WAN này: core 2 switch stack, mỗi chi nhánh 1 đường FTTH và VPN IPsec về HQ", "should_trigger": true},
+  {"query": "Quy hoạch mạng cho nhà máy 2 xưởng, cần tách mạng OT và IT", "should_trigger": true},
+  {"query": "Fortinet hay Palo Alto?", "should_trigger": false},
+  {"query": "Viết config VLAN cho switch Cisco 9300", "should_trigger": false},
+  {"query": "Wi-Fi nhà mình hay rớt, sửa sao?", "should_trigger": false},
+  {"query": "Mạng công ty chậm từ sáng, ping ra ngoài mất gói, debug giúp", "should_trigger": false},
+  {"query": "Thiết kế kiến trúc microservices cho app thương mại điện tử", "should_trigger": false}
+]

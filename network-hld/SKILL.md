@@ -68,7 +68,7 @@ Keep the design **as simple as the requirements allow**: every extra protocol, o
 - Include recurring costs (security/SD-WAN/cloud-management licenses, support contracts) and present a 3-year or 5-year TCO, because subscriptions often exceed hardware cost.
 - Label claims `[Sự thật]` (datasheet, pricing page), `[Nhà cung cấp tự nói]` (vendor marketing), `[Cộng đồng]` (forums, anecdotes).
 - Recommend getting at least two quotes from local distributors/integrators; Vietnam street prices differ a lot from US list prices.
-- Subagents for this research only if they run on a cheaper model than you (e.g. you are Opus → Sonnet/Haiku); at most one per option set; spot-check the key prices yourself.
+- Subagents for this research only if they run on a cheaper model than you (e.g. you are Opus → Sonnet/Haiku), or if you are running at xhigh/max effort and they run on the same model at low/medium effort; at most one per option set; spot-check the key prices yourself.
 
 ## 4. Diagrams
 
@@ -120,5 +120,11 @@ Fix anything that fails — it is cheaper than the user's integrator finding it.
 
 ## 8. Deliver
 
-- Deliver in the chosen format. File names: `hld-mang-<ten-to-chuc>.md` / `.docx`.
-- End with one short line offering the natural next step (e.g. LLD for the pilot site, a vendor comparison, a site-survey checklist), not a recap of what you did.
+Write the document as Markdown first (it is the master copy), then produce the chosen format from it:
+
+- **Artifact** — use the session's artifact tool. If it offers a document type (e.g. Docs), create from that type and follow its instructions for diagrams; otherwise publish one self-contained HTML page that renders the Mermaid blocks as diagrams (load mermaid from `cdn.jsdelivr.net`) and keeps every table. Reply with a one-line summary; the artifact card carries the link.
+- **Markdown** — save a `.md` file with Mermaid code blocks and send it to the user (or put it in the reply for a quick sketch).
+- **Word `.docx`** — load the docx skill; render each Mermaid diagram to an image (mermaid-cli if available, otherwise redraw it) so it survives outside a Markdown viewer, and keep the tables as real tables.
+- **Slide deck** — load the pptx skill (or the Slides artifact type if it exists and no file format was named). One idea per slide: Tóm tắt, overall topology, one slide per tier, segmentation, key decisions, risks, cost (if a BOM was requested). Put the detail in speaker notes and point to the full document.
+
+No format can drop the parts a reviewer relies on: the assumptions block, the decision log, the failure-scenario table, and sources and dates for any price. File names: `hld-mang-<ten-to-chuc>.md` / `.docx` / `.pptx`. End with one short line offering the natural next step (e.g. LLD for the pilot site, a vendor comparison, a site-survey checklist), not a recap of what you did.

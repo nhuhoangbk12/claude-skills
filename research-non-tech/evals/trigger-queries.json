@@ -1,0 +1,12 @@
+[
+  {"query": "Già hoá dân số ở VN đáng lo không?", "should_trigger": true},
+  {"query": "Tìm hiểu thực trạng và nguyên nhân áp lực học thêm ở Hà Nội", "should_trigger": true},
+  {"query": "So sánh cách Nhật và Hàn xử lý tỷ lệ sinh thấp", "should_trigger": true},
+  {"query": "Vì sao giá nhà ở TP.HCM ngày càng cao, các nước xử lý chuyện này thế nào?", "should_trigger": true},
+  {"query": "Tác động của việc tăng lương tối thiểu tới lao động phi chính thức ở Việt Nam", "should_trigger": true},
+  {"query": "Dân số Việt Nam năm 2024 là bao nhiêu?", "should_trigger": false},
+  {"query": "Mình có 500 triệu, nên gửi tiết kiệm hay mua vàng?", "should_trigger": false},
+  {"query": "Viết bài văn nghị luận về hiện tượng nghiện mạng xã hội", "should_trigger": false},
+  {"query": "Tóm tắt tin tức kinh tế hôm nay", "should_trigger": false},
+  {"query": "Nên chọn AWS hay GCP cho startup?", "should_trigger": false}
+]
